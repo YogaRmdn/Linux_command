@@ -1,0 +1,110 @@
+| Command    | Fungsi                                     | Contoh Penggunaan             |
+| ---------- | ------------------------------------------ | ----------------------------- |
+| `pwd`      | Menampilkan lokasi direktori saat ini      | `pwd`                         |
+| `ls`       | Menampilkan isi folder                     | `ls`                          |
+| `ls -l`    | Menampilkan detail file/folder             | `ls -l`                       |
+| `ls -la`   | Menampilkan file termasuk yang tersembunyi | `ls -la`                      |
+| `cd`       | Berpindah direktori                        | `cd /home/user`               |
+| `cd ..`    | Kembali satu direktori                     | `cd ..`                       |
+| `cd ~`     | Kembali ke home directory                  | `cd ~`                        |
+| `mkdir`    | Membuat folder baru                        | `mkdir project`               |
+| `rmdir`    | Menghapus folder kosong                    | `rmdir project`               |
+| `touch`    | Membuat file kosong                        | `touch file.txt`              |
+| `cp`       | Menyalin file                              | `cp file.txt backup.txt`      |
+| `cp -r`    | Menyalin folder                            | `cp -r folder1 folder2`       |
+| `mv`       | Memindahkan atau rename file               | `mv lama.txt baru.txt`        |
+| `rm`       | Menghapus file                             | `rm file.txt`                 |
+| `rm -r`    | Menghapus folder                           | `rm -r folder`                |
+| `rm -rf`   | Menghapus folder paksa                     | `rm -rf folder`               |
+| `cat`      | Menampilkan isi file                       | `cat file.txt`                |
+| `less`     | Membaca file panjang                       | `less log.txt`                |
+| `more`     | Membaca file per halaman                   | `more log.txt`                |
+| `head`     | Menampilkan 10 baris pertama               | `head file.txt`               |
+| `tail`     | Menampilkan 10 baris terakhir              | `tail file.txt`               |
+| `tail -f`  | Monitoring file realtime                   | `tail -f auth.log`            |
+| `nano`     | Editor teks sederhana                      | `nano file.txt`               |
+| `vim`      | Editor teks advanced                       | `vim file.txt`                |
+| `grep`     | Mencari teks dalam file                    | `grep "admin" user.txt`       |
+| `find`     | Mencari file                               | `find /home -name "*.txt"`    |
+| `locate`   | Mencari file cepat                         | `locate config.php`           |
+| `which`    | Menampilkan lokasi command                 | `which python3`               |
+| `whereis`  | Menampilkan lokasi binary                  | `whereis apache2`             |
+| `echo`     | Menampilkan teks                           | `echo "Hello"`                |
+| `history`  | Menampilkan riwayat command                | `history`                     |
+| `clear`    | Membersihkan terminal                      | `clear`                       |
+| `man`      | Dokumentasi command                        | `man ls`                      |
+| `whoami`   | Menampilkan user aktif                     | `whoami`                      |
+| `id`       | Menampilkan informasi user                 | `id`                          |
+| `passwd`   | Mengubah password                          | `passwd`                      |
+| `sudo`     | Menjalankan command sebagai root           | `sudo apt update`             |
+| `su`       | Berpindah user                             | `su root`                     |
+| `useradd`  | Menambah user                              | `sudo useradd fajar`          |
+| `usermod`  | Mengubah user                              | `sudo usermod -aG sudo fajar` |
+| `userdel`  | Menghapus user                             | `sudo userdel fajar`          |
+| `groupadd` | Membuat grup                               | `sudo groupadd admin`         |
+| `chmod`    | Mengubah permission file                   | `chmod 755 script.sh`         |
+| `chown`    | Mengubah pemilik file                      | `chown user:user file.txt`    |
+| `ps`       | Menampilkan proses aktif                   | `ps aux`                      |
+| `top`      | Monitoring proses realtime                 | `top`                         |
+| `htop`     | Monitoring proses interaktif               | `htop`                        |
+| `kill`     | Menghentikan proses                        | `kill 1234`                   |
+| `killall`  | Menghentikan proses berdasarkan nama       | `killall firefox`             |
+| `jobs`     | Menampilkan background job                 | `jobs`                        |
+| `bg`       | Menjalankan proses di background           | `bg`                          |
+| `fg`       | Menjalankan proses ke foreground           | `fg`                          |
+| `free -h`  | Melihat penggunaan RAM                     | `free -h`                     |
+| `df -h`    | Melihat kapasitas disk                     | `df -h`                       |
+| `du -sh`   | Melihat ukuran folder                      | `du -sh Downloads`            |
+| `mount`    | Mount filesystem                           | `mount /dev/sdb1 /mnt`        |
+| `umount`   | Unmount filesystem                         | `umount /mnt`                 |
+| `uname -a` | Informasi kernel Linux                     | `uname -a`                    |
+| `hostname` | Menampilkan nama host                      | `hostname`                    |
+| `date`     | Menampilkan tanggal dan waktu              | `date`                        |
+| `cal`      | Menampilkan kalender                       | `cal`                         |
+| `uptime`   | Menampilkan lama sistem hidup              | `uptime`                      |
+| `reboot`   | Restart sistem                             | `sudo reboot`                 |
+| `shutdown` | Mematikan sistem                           | `sudo shutdown now`           |
+
+Command Jaringan (Penting untuk Cyber Security)
+
+| Command          | Fungsi                          | Contoh                          |
+| ---------------- | ------------------------------- | ------------------------------- |
+| `ip addr`        | Melihat IP Address              | `ip addr`                       |
+| `ip route`       | Melihat routing table           | `ip route`                      |
+| `ping`           | Tes koneksi                     | `ping google.com`               |
+| `traceroute`     | Melihat jalur koneksi           | `traceroute google.com`         |
+| `ss -tuln`       | Melihat port terbuka            | `ss -tuln`                      |
+| `netstat -tulnp` | Melihat koneksi dan port        | `netstat -tulnp`                |
+| `dig`            | Query DNS                       | `dig google.com`                |
+| `nslookup`       | Lookup DNS                      | `nslookup google.com`           |
+| `host`           | Informasi DNS                   | `host google.com`               |
+| `arp -a`         | Melihat ARP Table               | `arp -a`                        |
+| `curl`           | Mengambil data dari website/API | `curl https://google.com`       |
+| `wget`           | Download file                   | `wget file.zip`                 |
+| `scp`            | Copy file melalui SSH           | `scp file.txt user@server:/tmp` |
+| `ssh`            | Remote server                   | `ssh user@192.168.1.10`         |
+
+Command Monitoring & Log
+
+| Command         | Fungsi                             | Contoh           |
+| --------------- | ---------------------------------- | ---------------- |
+| `journalctl`    | Melihat log systemd                | `journalctl -xe` |
+| `journalctl -f` | Monitoring log realtime            | `journalctl -f`  |
+| `dmesg`         | Melihat log kernel                 | `dmesg`          |
+| `last`          | Riwayat login                      | `last`           |
+| `lastlog`       | Login terakhir user                | `lastlog`        |
+| `w`             | User yang sedang login             | `w`              |
+| `who`           | Melihat user aktif                 | `who`            |
+| `lsof`          | Melihat file yang sedang digunakan | `lsof`           |
+| `watch`         | Menjalankan command berulang       | `watch df -h`    |
+
+Command Package Manager Ubuntu/Debian
+
+| Command       | Fungsi                  | Contoh                  |
+| ------------- | ----------------------- | ----------------------- |
+| `apt update`  | Update repository       | `sudo apt update`       |
+| `apt upgrade` | Update package          | `sudo apt upgrade`      |
+| `apt install` | Install package         | `sudo apt install nmap` |
+| `apt remove`  | Hapus package           | `sudo apt remove nmap`  |
+| `apt search`  | Cari package            | `apt search wireshark`  |
+| `dpkg -l`     | List package terinstall | `dpkg -l`               |
